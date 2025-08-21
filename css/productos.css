@@ -1,0 +1,114 @@
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: url("/img/fondo\ pagina.png") no-repeat center center fixed;
+  background-size: cover;
+  color: #333;
+}
+
+header {
+  background: linear-gradient(135deg, #0cc0df, #099cb2);
+  text-align: center;
+  padding: 20px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+header img {
+  height: 200px;
+  transition: transform 0.3s ease;
+}
+
+header img:hover {
+  transform: scale(1.05);
+}
+
+nav {
+  text-align: center;
+  padding: 15px 0;
+  background: #f8f8f8;
+  border-bottom: 3px solid #0cc0df;
+}
+
+nav a button {
+  background-color: #0cc0df;
+  border: none;
+  color: white;
+  padding: 12px 25px;
+  margin: 5px;
+  border-radius: 25px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+}
+
+nav a button:hover {
+  background-color: #099cb2;
+  transform: translateY(4px);
+}
+
+main {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+main h2 {
+  color: #00839a;
+  font-size: 28px;
+  margin-bottom: 15px;
+  text-decoration: overline;
+  text-shadow: 2px 2px 4px #000000;
+}
+
+main p {
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+marquee table img {
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+  transition: transform 0.3s ease;
+}
+
+marquee table img:hover {
+  transform: scale(1.05);
+}
+
+marquee table td {
+  background: #f0f9fb;
+  border-radius: 12px;
+  padding: 15px;
+  margin: 10px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+}
+
+footer {
+  background: #f4f4f4;
+  padding: 30px;
+  margin-top: 50px;
+  border-top: 3px solid #0cc0df;
+}
+
+footer table {
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+footer td {
+  vertical-align: top;
+  padding: 10px;
+  font-size: 15px;
+  color: #444;
+}
+
+footer b {
+  color: #0cc0df;
+  font-size: 17px;
+}
+
+footer p {
+  color: #666;
+  font-size: 14px;
+}
